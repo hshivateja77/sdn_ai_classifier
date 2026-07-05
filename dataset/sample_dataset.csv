@@ -1,0 +1,11 @@
+flow_duration,total_packets,total_bytes,bytes_per_second,avg_packet_size,protocol,label
+5,10,500,100,50,1,Attack
+6,15,600,100,40,1,Attack
+8,30,2000,250,80,6,Web
+10,50,5000,500,100,6,Web
+12,80,15000,1200,180,6,Video
+15,120,30000,2000,220,17,VoIP
+18,200,50000,2800,250,6,Video
+20,250,70000,3500,260,6,File
+25,300,90000,3600,270,6,File
+30,500,150000,5000,300,6,File

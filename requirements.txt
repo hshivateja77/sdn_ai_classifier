@@ -1,0 +1,27 @@
+# ─── Core Scientific Stack ────────────────────────────────────────────────────
+numpy>=1.24
+pandas>=1.5
+scikit-learn>=1.2
+scipy>=1.10
+
+# ─── Boosting Libraries ───────────────────────────────────────────────────────
+xgboost>=1.7
+lightgbm>=3.3
+
+# ─── Serialization ───────────────────────────────────────────────────────────
+joblib>=1.2
+
+# ─── SDN Controller ──────────────────────────────────────────────────────────
+# Ryu must be installed separately on Linux/Ubuntu (runs in Mininet environment)
+# pip install ryu==4.34
+# ryu==4.34
+
+# ─── Web Dashboard (optional) ────────────────────────────────────────────────
+flask>=2.3
+
+# ─── Network / PCAP analysis ─────────────────────────────────────────────────
+scapy>=2.5
+pyshark>=0.6
+
+# ─── Imbalanced-learn (for SMOTE training) ───────────────────────────────────
+imbalanced-learn>=0.10

@@ -1,0 +1,99 @@
+# ─── Ryu Framework Source (only keep our custom files) ──────────────────────
+ryu/ryu/
+ryu/debian/
+ryu/doc/
+ryu/etc/
+ryu/bin/
+ryu/tools/
+ryu/run_tests.sh
+ryu/tox.ini
+ryu/setup.py
+ryu/setup.cfg
+ryu/MANIFEST.in
+ryu/CONTRIBUTING.rst
+ryu/README.rst
+ryu/.pylintrc
+ryu/.readthedocs.yml
+ryu/.renovaterc.json
+ryu/.stickler.yml
+ryu/.github/
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+*.so
+
+# ─── Virtual Environment ──────────────────────────────────────────────────────
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# ─── Trained ML Models (too large for Git — use Git LFS or cloud storage) ────
+models/cicids_model.pkl
+models/iscx_model.pkl
+models/hybrid_model.pkl
+# Keep small scalers/encoders (< 5 MB) — they are fine to commit
+# models/hybrid_scaler.pkl   ← small, keep
+# models/iscx_scaler.pkl     ← small, keep
+# models/label_encoder.pkl   ← small, keep
+# models/scaler.pkl          ← small, keep
+model.pkl
+model/
+
+# ─── Datasets (too large for Git — download separately) ──────────────────────
+dataset/CICIDS2017/*.csv
+dataset/ISCX/*.arff
+dataset/ISCX/csv/
+dataset/MachineLearningCSV/
+
+# ─── PCAP / Network Capture Files ────────────────────────────────────────────
+*.pcap
+*.pcapng
+traffic/
+bigfile
+bigfile.*
+
+# ─── Duplicate HTML files ────────────────────────────────────────────────────
+index.html.1
+index.html.2
+index.html.3
+index.html.4
+index.html.5
+
+# ─── ZIP archives ─────────────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.tar
+
+# ─── CSV output files (generated at runtime) ─────────────────────────────────
+csv/
+
+# ─── Jupyter Notebooks checkpoints ───────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS files ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+*.log
